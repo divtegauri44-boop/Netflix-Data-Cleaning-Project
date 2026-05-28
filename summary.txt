@@ -1,0 +1,9 @@
+Summary of Changes
+
+1. Handled missing values using fillna()
+2. Removed duplicate rows using drop_duplicates()
+3. Standardized country names to lowercase
+4. Converted date format using pd.to_datetime()
+5. Renamed column headers
+6. Checked data types
+7. Saved cleaned dataset
